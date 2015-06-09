@@ -6,7 +6,8 @@
 
 `connection`
 
-es una clase que especifica la definición de propiedades y funciones necesarias para manipular los mensajes entre dispositivos.
+es un objeto del tipo _connection_ que define propiedades y funciones necesarias para manipular los mensajes entre dispositivos.
+
 
 `ws`
 
