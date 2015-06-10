@@ -9,3 +9,4 @@
  * [Propiedades](https://github.com/Parladuino/Javascript/wiki/connection_Propiedades)
  * [Eventos](https://github.com/Parladuino/Javascript/wiki/connection_Eventos)
 * [connectionEventArgs](https://github.com/Parladuino/Javascript/wiki/connectionEventArgs)
+* [message](https://github.com/Parladuino/Javascript/wiki/message)
