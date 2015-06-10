@@ -19,7 +19,7 @@ Clave privada o password correspondiente a la _publicKey_ del usuario de Parladu
 
 `String(8) ID`:
 
-Identificador único dentro de los dispositivos del usuario. Sirve como referencia para enviar mensajes a un dispositivo en particular.
+Identificador único dentro de los dispositivos del usuario. Este lo crea como referencia para enviar mensajes a un dispositivo en particular.
 
 `String(8) group`:
 
