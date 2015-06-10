@@ -4,3 +4,4 @@
  * [Propiedades](https://github.com/Parladuino/Javascript/wiki/device_propiedades)
  * [Métodos](https://github.com/Parladuino/Javascript/wiki/device_Metodos)
 * [connection](https://github.com/Parladuino/Javascript/wiki/connection)
+ * [Propiedades](https://github.com/Parladuino/Javascript/wiki/connection_Propiedades)
