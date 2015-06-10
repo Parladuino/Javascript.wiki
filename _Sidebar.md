@@ -12,3 +12,4 @@
 * [message](https://github.com/Parladuino/Javascript/wiki/message)
  * [Propiedades](https://github.com/Parladuino/Javascript/wiki/message_Propiedades)
 * [genericPin](https://github.com/Parladuino/Javascript/wiki/genericPin)
+ * [Propiedades](https://github.com/Parladuino/Javascript/wiki/genericPin_Propiedades)
