@@ -1,0 +1,31 @@
+# Clase connection
+
+### Propiedades
+
+***
+
+**Publicas**
+
+`String(40) publicKey`:
+
+Clave pública que identifica al usuario de Parladuino como propietario del dispositivo que se esta conectando.
+Se obtiene creando una cuenta en Parladuino.
+
+
+`String(40) privateKey`:
+
+Clave privada o password correspondiente a la _publicKey_ del usuario de Parladuino. Se obtiene creando una cuenta en Parladuino.
+
+
+`String(8) ID`:
+
+Identificador único dentro de los dispositivos del usuario. Sirve como referencia para enviar mensajes a un dispositivo en particular.
+
+`String(8) group`:
+
+Nombre del grupo en el cual se incluye el dispositivo que se esta conectando. Este nombre es creado por el usuario para agrupar dispositivos, y poder enviar mensajes a varios dispositivos a la vez.
+
+`boolean autoconnect`
+
+Si su valor es _true_ se restablecerá la conexión automaticamente en caso de corte con el servidor de Parladuino. Las características de la re-conexión serán las de la conexión inicial.
+
