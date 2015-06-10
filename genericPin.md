@@ -1,0 +1,1 @@
+Esta clase representa un pin, tanto análogo como digital, dentro del mensaje.
