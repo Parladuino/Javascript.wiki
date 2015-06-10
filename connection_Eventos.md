@@ -39,18 +39,3 @@ Se dispara cuando el WebSocket cierra la conexión con el servidor de Parladuino
 
 Se dispara cuando no se puede obtener credenciales del servidor de Parladuino.
 
-`onDigitalWrite`:
-
-Se dispara cuando se ejecuta la función _apply()_ sobre un mensaje cuya acción indica escribir un pin digital.
-
-`onAnalogWrite`:
-
-Se dispara cuando se ejecuta la función _apply()_ sobre un mensaje cuya acción indica escribir un pin análogo.
-
-`onDigitalRead`:
-
-Se dispara cuando se ejecuta la función _reply()_ sobre un mensaje cuya acción indica leer un pin digital.
-
-`onAnalogRead`:
-
-Se dispara cuando se ejecuta la función _reply()_ sobre un mensaje cuya acción indica leer un pin análogo.
