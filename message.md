@@ -1,0 +1,1 @@
+Esta clase representa un mensaje que se intercambia entre dispositivos a través del servicio de Parladuino.
