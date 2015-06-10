@@ -6,9 +6,9 @@
 
 >Todos las funciones que manejan los eventos de esta clase reciben dos parámetros: 
   
->  _sender_: el objeto del tipo _connection_ que generó la conexión.
+>  _sender_: el objeto del tipo _connection_ que disparó el evento.
 
->  _e_: un objeto del tipo _eventArgs_.
+>  _e_: un objeto del tipo _connectionEventArgs_.
 
 
 
