@@ -4,6 +4,7 @@
  * [Propiedades](https://github.com/Parladuino/Javascript/wiki/device_propiedades)
  * [Métodos](https://github.com/Parladuino/Javascript/wiki/device_Metodos)
  * [Eventos](https://github.com/Parladuino/Javascript/wiki/device_Eventos)
+* [deviceEventArgs](https://github.com/Parladuino/Javascript/wiki/deviceEventArgs)
 * [connection](https://github.com/Parladuino/Javascript/wiki/connection)
  * [Propiedades](https://github.com/Parladuino/Javascript/wiki/connection_Propiedades)
  * [Eventos](https://github.com/Parladuino/Javascript/wiki/connection_Eventos)
