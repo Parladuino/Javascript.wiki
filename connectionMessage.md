@@ -1,0 +1,1 @@
+Es un mensaje enviado por el servidor de Parladuino avisando la conexión o des-conexión de un dispositivo.
