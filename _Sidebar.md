@@ -2,3 +2,4 @@
 * [actions](https://github.com/Parladuino/Javascript/wiki/actions)
 * [device](https://github.com/Parladuino/Javascript/wiki/device)
  * [Propiedades](https://github.com/Parladuino/Javascript/wiki/device_propiedades)
+ * [Métodos](https://github.com/Parladuino/Javascript/wiki/device_M%C3%A9todos)
