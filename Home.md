@@ -1,3 +1,6 @@
+![Parladuino](https://avatars1.githubusercontent.com/u/12731315?v=3&s=460)
+
+
 # Bienvenidos al wiki de Parladuino-Javascript !
 
 Usando esta librería podrás conectar cualquier dispositivo que interprete Javascript con otros dispositivos a través del servicio que brinda [Parladuino](http://www.mind-tech.com.ar/Parladuino).. 
